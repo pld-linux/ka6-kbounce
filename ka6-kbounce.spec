@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		kbounce
 Summary:	Kbounce
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications/Games
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	69264e4627c536e57e15350287f6ae77
+# Source0-md5:	1c9329dc5e0732fcc0f8251d0fe59e33
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= 5.11.1
@@ -111,6 +111,7 @@ rm -rf $RPM_BUILD_ROOT
 %files data -f %{kaname}.lang
 %defattr(644,root,root,755)
 %{_desktopdir}/org.kde.kbounce.desktop
+%{_datadir}/config.kcfg/kbounce.kcfg
 %{_iconsdir}/hicolor/128x128/apps/kbounce.png
 %{_iconsdir}/hicolor/16x16/apps/kbounce.png
 %{_iconsdir}/hicolor/22x22/apps/kbounce.png
